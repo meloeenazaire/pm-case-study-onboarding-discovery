@@ -1,5 +1,5 @@
-# pm-case-study-onboarding-disco [English + French]
-* [EN] Product Case Study: Optimizing User Activation on "Gestion Pro" (Nounou-Top)
+# pm-case-study-onboarding-discovery [English + French]
+# Product Case Study: Optimizing User Activation on "Gestion Pro" (Nounou-Top)
   
 🔗 **Quick Links & Deliverables** 🔗 **Accès direct aux livrables :**
 * 📄 **[Read the Full Case Study (Notion)](https://app.notion.com/p/Note-de-cadrage-Optimisation-de-l-activation-sur-la-brique-Gestion-Pro-3826e5646ff680cc84f2e77523774b3c?source=copy_link)** — *Detailed methodology, discovery synthesis, and roadmap.*
@@ -32,9 +32,7 @@ The case study is broken down into three core product phases:
 * `/visuals`: User flows, navigation sitemap, and low-fidelity wireframes (built with FigJam).
 
 
-*[FR] Étude de cas Product Management : refonte du parcours d'onboarding et de découverte d'une brique "Gestion Pro" d'un site. Méthodologie de Discovery, priorisation, wireframing et stratégie de lancement (MVP/V2)
-
-# Étude de Cas Produit : Optimisation de l'activation sur "Gestion Pro" (Nounou-Top)
+# [FR] Étude de Cas Produit : Optimisation de l'activation sur "Gestion Pro" (Nounou-Top)
 
 Ce dépôt présente une étude de cas complète réalisée dans le cadre d'un exercice de Product Management (format 72h). L'objectif était de repenser le parcours de découverte d'une fonctionnalité administrative complexe pour augmenter l'activation des nouveaux inscrits et la conversion vers l'offre payante.
 
