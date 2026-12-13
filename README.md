@@ -2,8 +2,8 @@
 * [EN] Product Case Study: Optimizing User Activation on "Gestion Pro" (Nounou-Top)
 * 
 🔗 **Quick Links & Deliverables:**
-* 📄 **[Read the Full Case Study (Notion)]()** — *Detailed methodology, discovery synthesis, and roadmap.*
-* 🎨 **[Explore the User Flows & Wireframes (FigJam)](TON_LIEN_FIGJAM)** — *Interactive onboarding flow and redesigned navigation sitemap.*
+* 📄 **[Read the Full Case Study (Notion)](https://app.notion.com/p/Note-de-cadrage-Optimisation-de-l-activation-sur-la-brique-Gestion-Pro-3826e5646ff680cc84f2e77523774b3c?source=copy_link)** — *Detailed methodology, discovery synthesis, and roadmap.*
+* 🎨 **[Explore the User Flows & Wireframes (FigJam)](https://www.figma.com/board/COHakO7sw7GJMQ6tBKc2X1/NOUNOU-TOP?node-id=0-1&t=wftKLPTRDhiXGC18-1)** — *Interactive onboarding flow and redesigned navigation sitemap.*
 
 
 This repository showcases a comprehensive Product Management case study completed within a 72-hour timeframe. The goal was to redesign the discovery flow of a complex administrative feature to boost new user activation and drive paid conversions.
