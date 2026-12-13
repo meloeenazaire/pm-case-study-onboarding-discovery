@@ -1,7 +1,7 @@
 # pm-case-study-onboarding-disco [English + French]
 * [EN] Product Case Study: Optimizing User Activation on "Gestion Pro" (Nounou-Top)
   
-🔗 **Quick Links & Deliverables:** 🔗 **Accès direct aux livrables :**
+🔗 **Quick Links & Deliverables** 🔗 **Accès direct aux livrables :**
 * 📄 **[Read the Full Case Study (Notion)](https://app.notion.com/p/Note-de-cadrage-Optimisation-de-l-activation-sur-la-brique-Gestion-Pro-3826e5646ff680cc84f2e77523774b3c?source=copy_link)** — *Detailed methodology, discovery synthesis, and roadmap.*
 * 🎨 **[Explore the User Flows & Wireframes (FigJam)](https://www.figma.com/board/COHakO7sw7GJMQ6tBKc2X1/NOUNOU-TOP?node-id=0-1&t=wftKLPTRDhiXGC18-1)** — *Interactive onboarding flow and redesigned navigation sitemap.*
 
