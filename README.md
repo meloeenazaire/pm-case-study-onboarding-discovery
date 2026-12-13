@@ -27,11 +27,6 @@ The case study is broken down into three core product phases:
    * Prioritizing an iterative roadmap (**3-week MVP** vs. **2-month V2**).
    * Establishing post-launch KPIs and a cohort analysis strategy (4 to 6 weeks post-launch) to distinguish true activation from the novelty effect.
 
-## 📂 Repository Structure
-* `/docs`: Full product scoping document detailing the methodology and strategic trade-offs.
-* `/visuals`: User flows, navigation sitemap, and low-fidelity wireframes (built with FigJam).
-
-
 # [FR] Étude de Cas Produit : Optimisation de l'activation sur "Gestion Pro" (Nounou-Top)
 
 Ce dépôt présente une étude de cas complète réalisée dans le cadre d'un exercice de Product Management (format 72h). L'objectif était de repenser le parcours de découverte d'une fonctionnalité administrative complexe pour augmenter l'activation des nouveaux inscrits et la conversion vers l'offre payante.
@@ -54,7 +49,3 @@ Ce projet est structuré en trois phases clés de la gestion de produit :
 3. **Delivery & Stratégie Data :**
    * Découpage de la roadmap en itérations pragmatiques (**MVP** à 3 semaines vs **V2** à 2 mois).
    * Définition des KPIs de succès et mise en place d'une analyse de cohorte (à 4-6 semaines) pour isoler la vraie rétention de l'effet de nouveauté.
-
-## 📂 Contenu du repository
-* `/docs` : Note de cadrage complète détaillant la réflexion et les choix produit.
-* `/visuals` : User flows, arborescence de navigation et wireframes basse fidélité (réalisés sous FigJam).
